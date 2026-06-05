@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Teachable Machine → micro:bit Serial</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.12.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8.5/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+
+  <h2>🤖 Teachable Machine → micro:bit</h2>
+
+  <!-- CAMBIA ESTE LINK POR EL DE TU MODELO -->
+  <input id="modelURL" type="text"
+    placeholder="https://teachablemachine.withgoogle.com/models/XXXXXXX/">
+
+  <br>
+  <button id="conectar" onclick="conectarSerial()">🔌 Conectar micro:bit</button>
+  <button id="iniciar" onclick="iniciar()">▶️ Iniciar cámara</button>
+
+  <br>
+  <div id="webcam-container"></div>
+  <div id="clase">Esperando...</div>
+  <div id="estado">micro:bit: desconectada</div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
